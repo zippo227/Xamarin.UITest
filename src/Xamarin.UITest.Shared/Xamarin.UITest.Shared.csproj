@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net6.0;net462</TargetFrameworks>
+	<TargetFramework>net9.0</TargetFramework>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <LangVersion>12.0</LangVersion>
+    <LangVersion>13.0</LangVersion>
     <RootNamespace>Xamarin.UITest.Shared</RootNamespace>
     <AssemblyName>Xamarin.UITest.Shared</AssemblyName>
     <Nullable>disable</Nullable>

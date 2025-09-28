@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net6.0;net462</TargetFrameworks>
+	<TargetFramework>net9.0</TargetFramework>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <LangVersion>12.0</LangVersion>
+    <LangVersion>13.0</LangVersion>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
     <RootNamespace>Xamarin.UITest.Repl</RootNamespace>
@@ -41,6 +41,9 @@
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
     <EmbeddedResource Include="Files\net8.0\xut-repl.zip" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
+	<EmbeddedResource Include="Files\net9.0\xut-repl.zip" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Xamarin.UITest.Shared\Xamarin.UITest.Shared.csproj" />

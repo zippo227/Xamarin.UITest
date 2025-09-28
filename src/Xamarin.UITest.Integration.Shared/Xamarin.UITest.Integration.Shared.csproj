@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net6.0;net462</TargetFrameworks>
+	<TargetFramework>net9.0</TargetFramework>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <LangVersion>12.0</LangVersion>
+    <LangVersion>13.0</LangVersion>
     <OutputType>Library</OutputType>
     <RootNamespace>Xamarin.UITest.Integration.Shared</RootNamespace>
     <AssemblyName>Xamarin.UITest.Integration.Shared</AssemblyName>
