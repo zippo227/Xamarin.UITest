@@ -17,7 +17,7 @@ namespace Xamarin.UITest.iOS.ApplicationSigning.Entities
         public DeveloperCertificate(string base64EncodedString)
         {
             byte[] certificateData = Convert.FromBase64String(s: base64EncodedString);
-            X509Certificate certificate = new(data: certificateData);
+            X509Certificate certificate = X509CertificateLoader.LoadCertificate(certificateData);
             CommonName = ParseCommonNameFromSubject(certificateSubject: certificate.Subject);
             SHASum = certificate.GetCertHashString();
         }
