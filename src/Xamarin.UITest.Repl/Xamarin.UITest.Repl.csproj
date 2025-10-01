@@ -43,7 +43,7 @@
     <EmbeddedResource Include="Files\net8.0\xut-repl.zip" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
-	<EmbeddedResource Include="Files\net9.0\xut-repl.zip" />
+	<EmbeddedResource Include="Files\net8.0\xut-repl.zip" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Xamarin.UITest.Shared\Xamarin.UITest.Shared.csproj" />

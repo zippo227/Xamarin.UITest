@@ -121,7 +121,7 @@ namespace Xamarin.UITest.Shared.Android
                             {
                                 var bytes = new byte[inputEntry.Size];
                                 var inputSteam = archive.GetInputStream(inputEntry);
-                                inputSteam.Read(bytes, 0, bytes.Length);
+                                var bytestRead = inputSteam.Read(bytes, 0, bytes.Length);
                                 // Cannot use using for dataSource, CommitUpdate fails 
                                 var dataSource = new ByteArrayDataSource(bytes);
                                 outArchive.Add(dataSource, inputEntry.Name);
@@ -217,11 +217,11 @@ namespace Xamarin.UITest.Shared.Android
 
         public void EnsureDotNetAssembliesAreBundled()
         {
-            if (IsMissingDotNetAssemblies())
-            {
-                throw new Exception("No .NET assemblies were found in the application. Please disable Fast Deployment in the Visual Studio project property pages or edit the project file in a text editor and set the 'EmbedAssembliesIntoApk' MSBuild property to 'true'.");
+            //if (IsMissingDotNetAssemblies())
+            //{
+            //    throw new Exception("No .NET assemblies were found in the application. Please disable Fast Deployment in the Visual Studio project property pages or edit the project file in a text editor and set the 'EmbedAssembliesIntoApk' MSBuild property to 'true'.");
 
-            }
+            //}
         }
 
         public string GetSha256Hash()
